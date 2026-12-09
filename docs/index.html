@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Append-only SHA-256 audit chain for media asset changes, publishing approvals, and content fingerprints.">
+  <title>ECO Media Audit Registry</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #171322; color: #f5f0ff; }
+    body { margin: 0; }
+    main { max-width: 860px; margin: 0 auto; padding: 4rem 1.5rem; }
+    h1 { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.05; margin: .4rem 0 1rem; }
+    p, li { color: #c9c1d9; line-height: 1.65; }
+    .tag { color: #dfa6ff; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    section { border: 1px solid #443452; border-radius: 14px; padding: 1.2rem 1.5rem; margin-top: 1.5rem; background: #211a2d; }
+    a { color: #dfb5ff; }
+    code { color: #f6c4df; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="tag">Media provenance · Rust</p>
+    <h1>Every asset change leaves a verifiable trail.</h1>
+    <p>Record asset edits, release approvals, and publication or retraction events in an append-only SHA-256 chain. Each event fingerprints the supplied content and links to the previous record.</p>
+    <section>
+      <h2>Built for auditability</h2>
+      <ul>
+        <li>Persist events as newline-delimited JSON and flush each append.</li>
+        <li>Verify sequence, predecessor links, and entry hashes on reopen.</li>
+        <li>Compare candidate asset bytes with a recorded content digest.</li>
+      </ul>
+      <p><a href="architecture.md">Read the architecture</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-media-audit-registry">View source and usage</a></p>
+    </section>
+    <p>Hash chaining makes changes detectable; it does not replace signed checkpoints, protected backups, or access controls.</p>
+  </main>
+</body>
+</html>
