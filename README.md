@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 📹 🎧 📋 🔏 🧰 🥗 🐢 Media Audit Registry
 
-**Media Audit Registry** - Append-only media asset and publishing audit log with durable JSONL storage, content SHA-256 fingerprints, and verifiable hash-chain history.
+**About:** Append-only media asset and publishing audit log with durable JSONL storage, content SHA-256 fingerprints, and verifiable hash-chain history.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-media-audit-registry/](https://simoouahbighalinoa.github.io/eco-media-audit-registry/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
