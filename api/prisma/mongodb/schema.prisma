@@ -41,3 +41,19 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+model EcosysMediaAuditRegistryAuditRecord {
+  id                 String   @id @default(auto()) @map("_id") @db.ObjectId
+  ecosystemProjectId String
+  actorKey            String
+  action              String
+  resourceType        String
+  resourceKey         String
+  outcome             String
+  details             Json?
+  occurredAt          DateTime
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, occurredAt])
+  @@map("eco_media_audit_registry_auditrecords")
+}
