@@ -1,5 +1,5 @@
 {
-  "name": "eco-media-audit-registry",
+  "name": "@eco/media-audit-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
